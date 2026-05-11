@@ -1,0 +1,18 @@
+{
+  "id": "evt_01HG6X9K7QZE5MJ8YBKZ8ABCDE",
+  "type": "payment.succeeded",
+  "created": 1746230520,
+  "livemode": true,
+  "data": {
+    "object": {
+      "id": "py_01HG6X9K7QZE5MJ8YBKZ9",
+      "object": "payment",
+      "booking_id": "bk_01HG6X9K7QZE5MJ8YBKZ2",
+      "amount": { "amount": 25000, "currency": "GBP" },
+      "method": "card",
+      "status": "succeeded",
+      "stripe_payment_intent_id": "pi_3OabcXYZ",
+      "paid_at": "2026-05-11T12:02:00Z"
+    }
+  }
+}

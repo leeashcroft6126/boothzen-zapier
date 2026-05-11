@@ -1,0 +1,20 @@
+{
+  "id": "evt_01HG6X9K7QZE5MJ8YBKZ8FAILED",
+  "type": "payment.failed",
+  "created": 1746230600,
+  "livemode": true,
+  "data": {
+    "object": {
+      "id": "py_01HG6X9K7QZE5MJ8YBKZF",
+      "object": "payment",
+      "booking_id": "bk_01HG6X9K7QZE5MJ8YBKZ2",
+      "amount": { "amount": 25000, "currency": "GBP" },
+      "method": "card",
+      "status": "failed",
+      "stripe_payment_intent_id": "pi_3OdeclinedXYZ",
+      "failure_code": "card_declined",
+      "failure_message": "Your card was declined.",
+      "attempted_at": "2026-05-11T12:03:20Z"
+    }
+  }
+}

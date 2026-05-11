@@ -1,0 +1,18 @@
+{
+  "id": "evt_01HG6X9K7QZE5MJ8YBKZAABCDE",
+  "type": "quote.accepted",
+  "created": 1746230580,
+  "livemode": true,
+  "data": {
+    "object": {
+      "id": "qt_01HG6X9K7QZE5MJ8YBKZB",
+      "object": "quote",
+      "status": "accepted",
+      "customer_id": "cu_01HG6X9K7QZE5MJ8YBKZ3",
+      "customer_email": "jane@acmecorp.com",
+      "total": { "amount": 100000, "currency": "GBP" },
+      "accepted_at": "2026-05-11T12:03:00Z",
+      "expires_at": "2026-06-11T00:00:00Z"
+    }
+  }
+}

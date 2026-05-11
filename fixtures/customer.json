@@ -1,0 +1,13 @@
+{
+  "id": "cu_01HG6X9K7QZE5MJ8YBKZ3",
+  "object": "customer",
+  "name": "Jane Smith",
+  "email": "jane@acmecorp.com",
+  "phone": "+44 7700 900001",
+  "company": "Acme Corp",
+  "address_line1": "100 Oxford Street",
+  "city": "London",
+  "postal_code": "W1D 1LL",
+  "country": "GB",
+  "created_at": "2026-04-01T10:00:00Z"
+}
