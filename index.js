@@ -23,11 +23,27 @@ const triggers = {
   [quoteAccepted.key]: quoteAccepted,
 };
 
-// Creates — populated by Plan 03 (5 of the 6 actions: create_booking, create_lead, create_note, send_invoice, update_booking)
-const creates = {};
+// Creates — 5 of the 6 actions (Plan 147-03 / ZAPIER-02)
+const createBooking = require('./creates/create_booking');
+const createLead = require('./creates/create_lead');
+const createNote = require('./creates/create_note');
+const sendInvoice = require('./creates/send_invoice');
+const updateBooking = require('./creates/update_booking');
 
-// Searches — populated by Plan 03 (1 of the 6 actions: find_customer)
-const searches = {};
+const creates = {
+  [createBooking.key]: createBooking,
+  [createLead.key]: createLead,
+  [createNote.key]: createNote,
+  [sendInvoice.key]: sendInvoice,
+  [updateBooking.key]: updateBooking,
+};
+
+// Searches — 1 of the 6 actions (Plan 147-03 / ZAPIER-02)
+const findCustomer = require('./searches/find_customer');
+
+const searches = {
+  [findCustomer.key]: findCustomer,
+};
 
 module.exports = {
   version: packageJson.version,
