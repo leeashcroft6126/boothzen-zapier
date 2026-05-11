@@ -58,7 +58,6 @@ const makeInstantTrigger = (cfg) => ({
   display: {
     label: cfg.label,
     description: cfg.description,
-    important: true,
   },
   operation: {
     type: 'hook',
