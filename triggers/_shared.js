@@ -71,7 +71,7 @@ const makeInstantTrigger = (cfg) => ({
       }
       return [body];
     },
-    performList: async (z, bundle) => {
+    performList: async (z, _bundle) => {
       const params = Object.assign({ limit: 10 }, cfg.listQuery || {});
       const response = await z.request({
         url: `${API_BASE}/${cfg.listPath}`,
