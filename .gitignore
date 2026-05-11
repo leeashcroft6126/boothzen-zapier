@@ -1,0 +1,7 @@
+node_modules/
+build/
+*.zip
+.env
+.env.local
+coverage/
+.DS_Store
